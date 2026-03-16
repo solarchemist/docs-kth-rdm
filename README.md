@@ -11,7 +11,7 @@ This repository contains the documentation for the KTH Data Repository. The docu
 
 #### Example
 
-If you want to add a new document called usage:
+If you want to add a new document called `usage`:
 
 Create `docs/en/usage.md` for the English version.
 Create `docs/sv/usage.md` for the Swedish version.
